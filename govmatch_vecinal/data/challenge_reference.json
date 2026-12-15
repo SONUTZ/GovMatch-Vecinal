@@ -1,0 +1,23 @@
+{
+  "archive": {
+    "found": true,
+    "filename": "GovMatch_Vecinal_Entrega.zip",
+    "contains_csv": false,
+    "members": 39
+  },
+  "is_demo_dependency": false,
+  "instruction": "Coloca GovMatch_Vecinal_Entrega.zip o vw_Desafios_01.csv en data/reference/ y ejecuta python scripts/inspect_reference.py. La demo no depende de ellos.",
+  "status": "identificado",
+  "matches": [
+    {
+      "file": "vw_Desafios_01.csv",
+      "logical_record": 7,
+      "official_identifier": null,
+      "locator": "vw_Desafios_01.csv#registro=7",
+      "description": "El mismo reclamo ingresado por distintos canales",
+      "field": "Considerando_sus_respuestas_anteriores_existe_algun_detalle_o_ejemplo_especifico_que_desee_compartir_para_ayudarnos_a_co_6"
+    }
+  ],
+  "source_sha256": "d175049b066891703a68607cbae44ea21f8750c85b7f90d9042ed7f71a7f19a0",
+  "identifier_note": "El localizador es una referencia al CSV, no un identificador oficial inventado."
+}

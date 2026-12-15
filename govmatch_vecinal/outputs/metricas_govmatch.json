@@ -1,0 +1,185 @@
+{
+  "pairs": 21,
+  "tp": 6,
+  "fp": 0,
+  "fn": 2,
+  "tn": 13,
+  "precision": 1.0,
+  "recall": 0.75,
+  "f1": 0.8571428571428571,
+  "review_pairs": 4,
+  "area_correct": 15,
+  "area_total": 15,
+  "area_accuracy_pct": 100.0,
+  "details": [
+    {
+      "a": "D1",
+      "b": "D2",
+      "duplicate": true,
+      "predicted_duplicate": true,
+      "outcome": "sugerido",
+      "score": 0.699
+    },
+    {
+      "a": "D1",
+      "b": "D3",
+      "duplicate": true,
+      "predicted_duplicate": true,
+      "outcome": "sugerido",
+      "score": 0.8111
+    },
+    {
+      "a": "D2",
+      "b": "D3",
+      "duplicate": true,
+      "predicted_duplicate": true,
+      "outcome": "sugerido",
+      "score": 0.7269
+    },
+    {
+      "a": "D1",
+      "b": "D4",
+      "duplicate": false,
+      "predicted_duplicate": false,
+      "outcome": "independiente",
+      "score": 0.5484
+    },
+    {
+      "a": "D2",
+      "b": "D4",
+      "duplicate": false,
+      "predicted_duplicate": false,
+      "outcome": "independiente",
+      "score": 0.2495
+    },
+    {
+      "a": "D3",
+      "b": "D4",
+      "duplicate": false,
+      "predicted_duplicate": false,
+      "outcome": "independiente",
+      "score": 0.3627
+    },
+    {
+      "a": "A1",
+      "b": "A2",
+      "duplicate": true,
+      "predicted_duplicate": true,
+      "outcome": "sugerido",
+      "score": 0.7579
+    },
+    {
+      "a": "A1",
+      "b": "A3",
+      "duplicate": false,
+      "predicted_duplicate": false,
+      "outcome": "independiente",
+      "score": 0.3079
+    },
+    {
+      "a": "A2",
+      "b": "A3",
+      "duplicate": false,
+      "predicted_duplicate": false,
+      "outcome": "independiente",
+      "score": 0.55
+    },
+    {
+      "a": "L1",
+      "b": "L2",
+      "duplicate": true,
+      "predicted_duplicate": true,
+      "outcome": "sugerido",
+      "score": 0.7193
+    },
+    {
+      "a": "W1",
+      "b": "W2",
+      "duplicate": true,
+      "predicted_duplicate": true,
+      "outcome": "sugerido",
+      "score": 0.818
+    },
+    {
+      "a": "N1",
+      "b": "N2",
+      "duplicate": true,
+      "predicted_duplicate": false,
+      "outcome": "revision",
+      "score": 0.5948
+    },
+    {
+      "a": "D1",
+      "b": "L1",
+      "duplicate": false,
+      "predicted_duplicate": false,
+      "outcome": "independiente",
+      "score": 0.126
+    },
+    {
+      "a": "D2",
+      "b": "W1",
+      "duplicate": false,
+      "predicted_duplicate": false,
+      "outcome": "independiente",
+      "score": 0.1601
+    },
+    {
+      "a": "A1",
+      "b": "W2",
+      "duplicate": false,
+      "predicted_duplicate": false,
+      "outcome": "independiente",
+      "score": 0.125
+    },
+    {
+      "a": "A2",
+      "b": "N1",
+      "duplicate": false,
+      "predicted_duplicate": false,
+      "outcome": "independiente",
+      "score": 0.1354
+    },
+    {
+      "a": "L2",
+      "b": "W1",
+      "duplicate": false,
+      "predicted_duplicate": false,
+      "outcome": "independiente",
+      "score": 0.1177
+    },
+    {
+      "a": "L1",
+      "b": "N2",
+      "duplicate": false,
+      "predicted_duplicate": false,
+      "outcome": "independiente",
+      "score": 0.1406
+    },
+    {
+      "a": "D1",
+      "b": "U2",
+      "duplicate": true,
+      "predicted_duplicate": false,
+      "outcome": "revision",
+      "score": 0.4
+    },
+    {
+      "a": "D2",
+      "b": "U1",
+      "duplicate": false,
+      "predicted_duplicate": false,
+      "outcome": "revision",
+      "score": 0.0
+    },
+    {
+      "a": "A1",
+      "b": "U1",
+      "duplicate": false,
+      "predicted_duplicate": false,
+      "outcome": "revision",
+      "score": 0.0
+    }
+  ],
+  "limitation": "Muestra ficticia etiquetada manualmente para regresión, no evaluación municipal externa. Las revisiones cuentan como no duplicado para estas métricas."
+}

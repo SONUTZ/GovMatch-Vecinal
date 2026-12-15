@@ -1,0 +1,10 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {filterRecords,summarize,weekly,toCSV,EMPTY_FILTERS} from '../src/data.js';
+const snapshot=JSON.parse(fs.readFileSync(new URL('../public/official-snapshot.json',import.meta.url),'utf8'));
+test('snapshot has explicitly synthetic records and separate official case',()=>{assert.equal(snapshot.complaints.length,480);assert.ok(snapshot.complaints.every(r=>r.source==='demo'));assert.equal(snapshot.official.catalog_records,352);assert.ok(snapshot.official.challenges.find(c=>c.source_file==='vw_Desafios_01.csv'&&c.record_number===7));});
+test('browser totals equal Python totals for snapshot',()=>{const js=summarize(snapshot.complaints,snapshot.reference_date),py=snapshot.summary;for(const k of ['total','open','resolved','overdue','high_priority','median_response_hours','response_denominator','sla_pct','sla_denominator','sla_ontime'])assert.equal(js[k],py[k],k);for(const k of ['by_country','by_department','by_topic','by_status'])assert.deepEqual(js[k].map(x=>[x.name,x.value]).sort(),py[k].map(x=>[x.name,x.value]).sort());});
+test('combined filters constrain every row and all chart totals',()=>{const selected=filterRecords(snapshot.complaints,{...EMPTY_FILTERS,country:'Perú',topic:'Limpieza urbana',status:'Pendiente'});assert.ok(selected.length);assert.ok(selected.every(r=>r.country==='Perú'&&r.topic==='Limpieza urbana'&&r.status==='Pendiente'));const stats=summarize(selected);assert.equal(stats.total,selected.length);assert.equal(stats.by_country.length,1);assert.equal(stats.by_topic.length,1);assert.equal(weekly(stats.timeline).reduce((n,r)=>n+r.received,0),selected.length);});
+test('empty filters result has no invented percentages',()=>{const s=summarize([]);assert.equal(s.total,0);assert.equal(s.sla_pct,null);assert.equal(s.median_response_hours,null);});
+test('CSV exports retain synthetic origin and escape spreadsheet formulas',()=>{const csv=toCSV([{...snapshot.complaints[0],title:'=HYPERLINK("x")'}]);assert.ok(csv.includes('"demo"'));assert.ok(csv.includes("'=HYPERLINK"));});

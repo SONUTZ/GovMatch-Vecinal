@@ -1,0 +1,149 @@
+{
+  "catalog_records": 352,
+  "company_names_normalized": 333,
+  "exact_duplicate_records": 0,
+  "challenges": 35,
+  "missing": {
+    "descripcion_solucion": 5,
+    "problema_publico_objetivo": 284,
+    "propuesta_gobierno_local": 73,
+    "nombre_solucion": 284,
+    "tecnologias_utilizadas": 5,
+    "pagina_web": 8,
+    "implementacion_gobiernos": 285,
+    "poc_piloto_gratuito": 14,
+    "disposicion_piloto": 14,
+    "sector_vertical": 0,
+    "modelo_contratacion": 284,
+    "nombre_empresa": 0
+  },
+  "inventory": [
+    {
+      "archivo": "data_dictionary.csv",
+      "registros": 506,
+      "columnas": 7,
+      "sha256": "5566de438e13846ab272fedbb68f36582f8f5e568ec773a4e9f98a30fb06343b"
+    },
+    {
+      "archivo": "vw_Capacidades_IA_Chile.csv",
+      "registros": 68,
+      "columnas": 7,
+      "sha256": "dde703e1a27f26d7b95f694f726f5ecd93a35c9a818e6726a3825b3100dffcdc"
+    },
+    {
+      "archivo": "vw_CIIAR.csv",
+      "registros": 127,
+      "columnas": 31,
+      "sha256": "8e246a174e5cbb02532ddce1af508512afb6957edf469920fea3b4597ffb8220"
+    },
+    {
+      "archivo": "vw_Colaboracion_IA_Paises.csv",
+      "registros": 21,
+      "columnas": 6,
+      "sha256": "06c64847845f91df890fd31d7abd8d56cfbba193755302f9b663250937472a25"
+    },
+    {
+      "archivo": "vw_DesafIA_Ciudades.csv",
+      "registros": 83,
+      "columnas": 42,
+      "sha256": "627cceff1cb6f52c3723f041525dac9741ed91f69310ba7528f12ae6d682274b"
+    },
+    {
+      "archivo": "vw_Desafios_01.csv",
+      "registros": 12,
+      "columnas": 14,
+      "sha256": "d175049b066891703a68607cbae44ea21f8750c85b7f90d9042ed7f71a7f19a0"
+    },
+    {
+      "archivo": "vw_Desafios_02.csv",
+      "registros": 10,
+      "columnas": 23,
+      "sha256": "cb3520c007eb9f78e584675acf03ec54883fc220a21d21eba7e43db138f6f42d"
+    },
+    {
+      "archivo": "vw_Desafios_03.csv",
+      "registros": 13,
+      "columnas": 16,
+      "sha256": "22f68d3295cf58f958fd4a9968c542ff5ce3d4b5c8e32d1d72a8232d8ebc5a74"
+    },
+    {
+      "archivo": "vw_Desafios_Prioritarios_IA_Argentina.csv",
+      "registros": 12,
+      "columnas": 3,
+      "sha256": "49e79d263cdc7af93c131a8f9279307348de912c1a562c53a565f1dd68a71d1d"
+    },
+    {
+      "archivo": "vw_Directorio_Startups_GovTech.csv",
+      "registros": 352,
+      "columnas": 17,
+      "sha256": "6eab3ef78724083587eac4637c4bd7a5f7d267f0ca9a17005d0250d02f0b8eca"
+    },
+    {
+      "archivo": "vw_Formulario_Startups.csv",
+      "registros": 20,
+      "columnas": 14,
+      "sha256": "ca919398e9f4f6574ea1f6daf5aad49a4b00e0b918b32c6428d9b92032a18bed"
+    },
+    {
+      "archivo": "vw_Fortalezas_Brechas_IA_Paises.csv",
+      "registros": 116,
+      "columnas": 7,
+      "sha256": "59964c5a868a2475343cce3e911e0ec36a83c2879cf90d80da9b0a293e77d023"
+    },
+    {
+      "archivo": "vw_Indice_IA_68.csv",
+      "registros": 51,
+      "columnas": 93,
+      "sha256": "59e39d21de7b39bc4f5710db357c4bfedd6d015133505a1a524b461fcd218742"
+    },
+    {
+      "archivo": "vw_Indice_IA_71.csv",
+      "registros": 9,
+      "columnas": 96,
+      "sha256": "b58b7b4cd8f916f95c1f9c88581a31dc338e5595c6ba40a46be40d9457960d88"
+    },
+    {
+      "archivo": "vw_Indice_IA_Distribucion_Paises.csv",
+      "registros": 24,
+      "columnas": 10,
+      "sha256": "8d2059b4471b72d0b696f48d4e8139d1b54ee5d11d75ce72fa3a082ccb76a73f"
+    },
+    {
+      "archivo": "vw_Indice_Transformacion_Digital.csv",
+      "registros": 322,
+      "columnas": 93,
+      "sha256": "06bb8b7cab4e6e7d95018f336f381827052acc33e7575f908875fe8f85a0a28b"
+    },
+    {
+      "archivo": "vw_Plan_Accion_IA_Chile.csv",
+      "registros": 39,
+      "columnas": 4,
+      "sha256": "9f5a236983e142a65dab2e7c64b61b4d643e7cfaebf0fb3687043945b4fb4fe1"
+    },
+    {
+      "archivo": "vw_Plan_Accion_IA_Uruguay.csv",
+      "registros": 22,
+      "columnas": 4,
+      "sha256": "173ed26602480d6589761c6022f5b8c034f547d14b6a9b48722348aaa735a755"
+    },
+    {
+      "archivo": "vw_Proveedores_IA.csv",
+      "registros": 79,
+      "columnas": 9,
+      "sha256": "a830237fb40ce2e7c80b85628a994e0bc91dbfd995a31273928fe706e96f0a31"
+    },
+    {
+      "archivo": "vw_Proyectos.csv",
+      "registros": 14,
+      "columnas": 11,
+      "sha256": "f04b130c87800fad49efb8e8e9a6ed059ace2bd80531bf25faee6d9dd19e8316"
+    },
+    {
+      "archivo": "vw_Soluciones_IA_Paises.csv",
+      "registros": 44,
+      "columnas": 6,
+      "sha256": "a95cb5f32df4c0c3475096b7f9ccd028ac83e16e7e88f58ae43b17a90c1279d6"
+    }
+  ],
+  "note": "Registro CSV es la posición lógica contando encabezado; no es la línea física de un archivo con textos multilínea. No existen claves para unir las encuestas anónimas por municipio."
+}

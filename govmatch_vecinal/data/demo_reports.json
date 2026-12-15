@@ -1,0 +1,6 @@
+[
+ {"id":"D1","channel":"web","description":"Hay un bache grande en la vía y los autos golpean al pasar. Necesita reparación.","location":"Calle Los Pinos 120","created_at":"2026-12-14T09:00:00+00:00","expected_area":"Obras públicas","group":"bache_pinos"},
+ {"id":"D2","channel":"whatsapp_simulado","description":"Reporto un hueco peligroso en el asfalto; las ruedas caen dentro al circular.","location":"Los Pinos, frente al número 120","created_at":"2026-12-14T10:00:00+00:00","expected_area":"Obras públicas","group":"bache_pinos"},
+ {"id":"D3","channel":"telefono_simulado","description":"La pista está hundida y hay un hoyo donde golpean los autos. Por favor arreglar el pavimento.","location":"Calle Los Pinos, 120","created_at":"2026-12-14T11:00:00+00:00","expected_area":"Obras públicas","group":"bache_pinos"},
+ {"id":"D4","channel":"web","description":"Hay un bache grande en la vía y los autos golpean al pasar. Necesita reparación.","location":"Calle El Sol 850","created_at":"2026-12-14T10:30:00+00:00","expected_area":"Obras públicas","group":"bache_sol"}
+]

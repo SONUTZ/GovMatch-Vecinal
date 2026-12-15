@@ -1,0 +1,9 @@
+[
+ {"a":"D1","b":"D2","duplicate":true},{"a":"D1","b":"D3","duplicate":true},{"a":"D2","b":"D3","duplicate":true},
+ {"a":"D1","b":"D4","duplicate":false},{"a":"D2","b":"D4","duplicate":false},{"a":"D3","b":"D4","duplicate":false},
+ {"a":"A1","b":"A2","duplicate":true},{"a":"A1","b":"A3","duplicate":false},{"a":"A2","b":"A3","duplicate":false},
+ {"a":"L1","b":"L2","duplicate":true},{"a":"W1","b":"W2","duplicate":true},{"a":"N1","b":"N2","duplicate":true},
+ {"a":"D1","b":"L1","duplicate":false},{"a":"D2","b":"W1","duplicate":false},{"a":"A1","b":"W2","duplicate":false},
+ {"a":"A2","b":"N1","duplicate":false},{"a":"L2","b":"W1","duplicate":false},{"a":"L1","b":"N2","duplicate":false},
+ {"a":"D1","b":"U2","duplicate":true},{"a":"D2","b":"U1","duplicate":false},{"a":"A1","b":"U1","duplicate":false}
+]

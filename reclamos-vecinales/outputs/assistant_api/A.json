@@ -1,0 +1,450 @@
+{
+  "generated_at": "2026-12-15T20:02:00.887166+00:00",
+  "query": "Tiempos elevados de respuesta a la ciudadanía, Falta de datos consolidados sobre requerimientos ciudadanos, Baja integración entre canales (presencial, telefónico, app, web)\nClasificación automática de solicitudes, Automatización de flujos internos, Integración inteligente de canales\nEl mismo reclamo ingresado por distintos canales\nAnálisis predictivo para optimizar el mantenimiento y la vida útil de los activos., Integración inteligente de datos de diversas fuentes para una visión holística de la infraestructura., Plataformas de gestión de activos digitales con capacidad de análisis y visualización.\n--",
+  "challenge_source": null,
+  "profile": {
+    "channel": "whatsapp",
+    "tools": "Excel",
+    "technical_capacity": "limitada",
+    "budget": "limitado",
+    "country": "desconocido",
+    "hard_requirements": []
+  },
+  "options": [
+    {
+      "candidate_id": "GT-0316",
+      "company": "Margay Studio",
+      "solution": "Nombre de solución no informado",
+      "web_raw": "https://margaystudio.io/",
+      "similarity": 0.049668,
+      "score": 0.179668,
+      "matched_terms": [
+        "canales",
+        "integracion",
+        "distintos canales",
+        "analisis",
+        "digitales",
+        "datos",
+        "fuentes",
+        "visualizacion"
+      ],
+      "adjustments": [
+        {
+          "points": 0.055,
+          "reason": "Declara una interfaz o modalidad que merece evaluar para un equipo pequeño; no prueba facilidad de adopción.",
+          "evidence_id": "GT-0316:simple"
+        },
+        {
+          "points": 0.025,
+          "reason": "Declara un piloto sin costo; confirmar alcance y costos posteriores.",
+          "evidence_id": "GT-0316:pilot_free"
+        },
+        {
+          "points": 0.025,
+          "reason": "Declara exportación o formatos compatibles; verificar el flujo real con Excel.",
+          "evidence_id": "GT-0316:export"
+        },
+        {
+          "points": 0.025,
+          "reason": "El canal actual aparece en la declaración del catálogo.",
+          "evidence_id": "GT-0316:channel"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "GT-0316:simple",
+          "field": "tecnologias_utilizadas",
+          "quote": "y automatizaciones\n\nBases de datos e infraestructura\n\t•\tBigQuery, PostgreSQL (Supabase), SQL Server\n\t•\tGoogle Cloud Platform (GCP)\n\t•\tDocker para despliegue y portabilidad\n\nAnalítica y visualización\n\t•\tLooker Studio\n\t•\tGeneración de dashboards dinámicos y reportes automatizados\n\nFrontend y experiencia de usuario\n\t•\tInterfaces web mod",
+          "source_file": "vw_Directorio_Startups_GovTech.csv",
+          "record_number": 316,
+          "kind": "declaracion_catalogo"
+        },
+        {
+          "evidence_id": "GT-0316:integration",
+          "field": "descripcion_solucion",
+          "quote": "form, Load), que permite centralizar información proveniente de múltiples fuentes (bases de datos, planillas, APIs y documentos) en un modelo unificado y consistente, sin necesidad de reemplazar sistemas actuales.\n\nA partir de esta base, desarrollamos una capa de inteligencia que permite:\n\t•\tAutomatizar la ingesta y actualización de",
+          "source_file": "vw_Directorio_Startups_GovTech.csv",
+          "record_number": 316,
+          "kind": "declaracion_catalogo"
+        },
+        {
+          "evidence_id": "GT-0316:pilot_free",
+          "field": "poc_piloto_gratuito",
+          "quote": "Actualmente no contamos con un esquema de piloto completamente gratuito, ya que nuestro enfoque se basa en implementar soluciones reales con alcance acotado y resultados medibles desde el inicio.\n\nSin embargo, trabajamos con un modelo de implementación progresiva, que permite desarrollar pi",
+          "source_file": "vw_Directorio_Startups_GovTech.csv",
+          "record_number": 316,
+          "kind": "declaracion_catalogo"
+        },
+        {
+          "evidence_id": "GT-0316:export",
+          "field": "tecnologias_utilizadas",
+          "quote": "ia artificial:\n\nIntegración de datos\n\t•\tIntegración con cualquier fuente de datos: bases de datos, planillas (Excel/Google Sheets), APIs, archivos estructurados y no estructurados\n\t•\tPipelines ETL desarrollados en Python para extracción, transformación y carga automática\n\t•\tProcesamiento y normalización de datos fragmentados\n\nBackend",
+          "source_file": "vw_Directorio_Startups_GovTech.csv",
+          "record_number": 316,
+          "kind": "declaracion_catalogo"
+        },
+        {
+          "evidence_id": "GT-0316:channel",
+          "field": "tecnologias_utilizadas",
+          "quote": "ón automatizada de contenido y análisis\n\nCanales de interacción\n\tIntegración con múltiples canales:\n\t•\tWeb\n\t•\tWhatsApp\n\t•\tTelegram\n\t•\tEmail\n\t•\tFormularios digitales\n\nEsto permite que la información estructurada sea accesible tanto para equipos internos como para ciudadanos, desde los canales que ya utilizan",
+          "source_file": "vw_Directorio_Startups_GovTech.csv",
+          "record_number": 316,
+          "kind": "declaracion_catalogo"
+        },
+        {
+          "evidence_id": "GT-0316:citizen_services",
+          "field": "propuesta_gobierno_local",
+          "quote": "hacia la ciudadanía.\n\nAplicaciones concretas:\n\t•\tIntegración de datos de distintas áreas (turismo, servicios, reclamos, normativa) en un único sistema\n\t•\tGeneración de indicadores y tableros para toma de decisiones en tiempo real\n\t•\tAnálisis de tendencias (por ejemplo, demanda turística, uso de servicios, patrones ciudadanos)\n\t•\tBase e",
+          "source_file": "vw_Directorio_Startups_GovTech.csv",
+          "record_number": 316,
+          "kind": "declaracion_catalogo"
+        }
+      ],
+      "description": "Nuestra solución se basa en la integración y estructuración de datos dispersos mediante un motor ETL (Extract, Transform, Load), que permite centralizar información proveniente de múltiples fuentes (bases de datos, planillas, APIs y documentos) en un modelo unificado y consistente, sin necesidad de reemplazar sistemas actuales.\n\nA partir de esta base, desarrollamos una capa de inteligencia que permite:\n\t•\tAutomatizar la ingesta y actualización de datos\n\t•\tEstandarizar y limpiar información fragmentada\n\t•\tGenerar indicadores y reportes en tiempo real\n\t•\tHabilitar sistemas de consulta en lenguaje natural (IA) sobre datos y documentación\n\t•\tExponer la información de forma accesible a través de distintos canales digitales\n\nEste enfoque ya ha sido implementado en el sector privado para integrar grandes volúmenes de información y transformarlos en herramientas de gestión y toma de decisiones basadas en datos. \n\nEl diferencial de la solución es que no se limita a visualizar datos, sino que organiza la información de forma estructural, permitiendo que luego pueda ser utilizada por sistemas de analítica, inteligencia artificial o canales de atención.",
+      "pilot_declaration": "Actualmente no contamos con un esquema de piloto completamente gratuito, ya que nuestro enfoque se basa en implementar soluciones reales con alcance acotado y resultados medibles desde el inicio.\n\nSin embargo, trabajamos con un modelo de implementación progresiva, que permite desarrollar pilotos de bajo costo y bajo riesgo en un período aproximado de 60 a 90 días, enfocados en un área específica (por ejemplo, integración de datos, turismo o servicios).\n\nEste enfoque permite validar rápidamente el impacto de la solución en un entorno real y controlado, sin necesidad de grandes inversiones iniciales, y con posibilidad de escalamiento posterior en función de los resultados obtenidos.",
+      "contract_declaration": "No informado",
+      "country_declaration": "Uruguay",
+      "pending": [
+        "Precio de licencia, puesta en marcha y costo mensual total: no confirmado.",
+        "Integración con los sistemas concretos del municipio: pendiente de demostración.",
+        "Seguridad, protección de datos, accesibilidad, soporte y condiciones de contratación: revisar antes del piloto."
+      ],
+      "source": {
+        "file": "vw_Directorio_Startups_GovTech.csv",
+        "record_number": 316
+      },
+      "web": {
+        "checked_at": "2026-12-15T19:56:44.778932+00:00",
+        "status": "pendiente_de_validacion",
+        "sources": [
+          {
+            "url": "https://margaystudio.io/",
+            "title": "Margay Studio · Datos, conocimiento y tecnología a medida",
+            "retrieved_at": "2026-12-15T19:56:43.676051+00:00",
+            "sha256": "2fce5cd52be0ade78dba5b6fa57d3005191511ceea7821a5fb9b762dd7bcd767",
+            "quotes": [],
+            "status": "pagina_accesible_sin_evidencia_relevante",
+            "kind": "fuente_publica_del_proveedor",
+            "warning": "Texto público del proveedor; no es verificación independiente de desempeño ni certificación."
+          }
+        ],
+        "errors": [],
+        "search": {
+          "query": "Margay Studio atención ciudadana reclamos",
+          "url": "https://html.duckduckgo.com/html/?q=Margay%20Studio%20atenci%C3%B3n%20ciudadana%20reclamos",
+          "status": "sin_resultados_o_bloqueada",
+          "results": []
+        },
+        "cached": true
+      },
+      "priority": 1,
+      "fit_reason": "Coincide con atención ciudadana y con estos términos del reto: canales, integracion, distintos canales, analisis, digitales, datos. Ver los extractos y ajustes; el puntaje no es una probabilidad de éxito.",
+      "next_step": "Solicitar una demostración con 20 reclamos ficticios de dos canales. Verificar detección de duplicados, derivación y trazabilidad; pedir propuesta económica y condiciones de datos antes de acordar un piloto de 30 días."
+    },
+    {
+      "candidate_id": "GT-0113",
+      "company": "Abka Colombia / Filedesk",
+      "solution": "Nombre de solución no informado",
+      "web_raw": "www.filedesk.com.co",
+      "similarity": 0.045454,
+      "score": 0.175454,
+      "matched_terms": [
+        "automatizacion flujos",
+        "integracion",
+        "solicitudes",
+        "automatizacion",
+        "clasificacion",
+        "canales",
+        "flujos",
+        "requerimientos"
+      ],
+      "adjustments": [
+        {
+          "points": 0.055,
+          "reason": "Declara una interfaz o modalidad que merece evaluar para un equipo pequeño; no prueba facilidad de adopción.",
+          "evidence_id": "GT-0113:simple"
+        },
+        {
+          "points": 0.025,
+          "reason": "Declara un piloto sin costo; confirmar alcance y costos posteriores.",
+          "evidence_id": "GT-0113:pilot_free"
+        },
+        {
+          "points": 0.025,
+          "reason": "Declara exportación o formatos compatibles; verificar el flujo real con Excel.",
+          "evidence_id": "GT-0113:export"
+        },
+        {
+          "points": 0.025,
+          "reason": "El canal actual aparece en la declaración del catálogo.",
+          "evidence_id": "GT-0113:channel"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "GT-0113:simple",
+          "field": "tecnologias_utilizadas",
+          "quote": "itectura\nArquitectura basada en microservicios, que permite escalabilidad independiente por módulo\nDespliegue cloud, on-premise o híbrido, según requerimientos de la entidad\nContenerización (ej. Docker) para portabilidad y consistencia en entornos\nBalanceo de carga y alta disponibilidad\n2. Backend y lógica de negocio\nServicios desaco",
+          "source_file": "vw_Directorio_Startups_GovTech.csv",
+          "record_number": 113,
+          "kind": "declaracion_catalogo"
+        },
+        {
+          "evidence_id": "GT-0113:integration",
+          "field": "descripcion_solucion",
+          "quote": "omo la clasificación inteligente de documentos, automatización de tareas, gestión de solicitudes (como PQRS), integración con sistemas existentes y analítica en tiempo real, FileDesk permite transformar procesos tradicionales en operaciones ágiles, trazables y eficientes.\nSu enfoque es altamente adaptable, lo que le permite aplicarse en distin",
+          "source_file": "vw_Directorio_Startups_GovTech.csv",
+          "record_number": 113,
+          "kind": "declaracion_catalogo"
+        },
+        {
+          "evidence_id": "GT-0113:pilot_free",
+          "field": "poc_piloto_gratuito",
+          "quote": "Sí. Desde FileDesk contamos con un esquema de Prueba de Concepto (PoC) / Piloto Gratuito diseñado específicamente para gobiernos locales.\n\nDuración estándar:\nEntre 8 y 12 semanas (2 a 3 meses), dependiendo del alcance definido con la entidad.\n\nAlcance básico del piloto:\n\nImplementación de la plataforma en u",
+          "source_file": "vw_Directorio_Startups_GovTech.csv",
+          "record_number": 113,
+          "kind": "declaracion_catalogo"
+        },
+        {
+          "evidence_id": "GT-0113:export",
+          "field": "tecnologias_utilizadas",
+          "quote": "Pipeline de datos estructurados y no estructurados\nDashboards en tiempo real (KPIs operativos y estratégicos)\nExportación e integración con herramientas BI\nBase para modelos de analítica predictiva\n7. Seguridad y cumplimiento\nAutenticación y autorización basada en roles (RBAC)\nCifrado de datos en tránsito y en reposo\nAuditoría completa de",
+          "source_file": "vw_Directorio_Startups_GovTech.csv",
+          "record_number": 113,
+          "kind": "declaracion_catalogo"
+        },
+        {
+          "evidence_id": "GT-0113:on_premise",
+          "field": "tecnologias_utilizadas",
+          "quote": "a\nArquitectura basada en microservicios, que permite escalabilidad independiente por módulo\nDespliegue cloud, on-premise o híbrido, según requerimientos de la entidad\nContenerización (ej. Docker) para portabilidad y consistencia en entornos\nBalanceo de carga y alta disponibilidad\n2. Backend y lógica de negocio\nServicios desacoplados para",
+          "source_file": "vw_Directorio_Startups_GovTech.csv",
+          "record_number": 113,
+          "kind": "declaracion_catalogo"
+        },
+        {
+          "evidence_id": "GT-0113:channel",
+          "field": "tecnologias_utilizadas",
+          "quote": "ativa\n9. Omnicanalidad\nIntegración con múltiples canales:\nEmail\nFormularios web\nAPIs externas\nMensajería (ej. WhatsApp)\nCentralización de interacciones en un solo flujo\nVentaja técnica clave\n\nFileDesk no es un sistema monolítico, sino una plataforma componible que permite a las entidades:\n\nIntegrarse sin reemplazar sistemas existentes\nE",
+          "source_file": "vw_Directorio_Startups_GovTech.csv",
+          "record_number": 113,
+          "kind": "declaracion_catalogo"
+        },
+        {
+          "evidence_id": "GT-0113:citizen_services",
+          "field": "sector_vertical",
+          "quote": "Atención ciudadana, Movilidad urbana, Seguridad ciudana, Seguridad urbana, Salud, Educación, Sostenibilidad (ambiente), Gestión de residuos, Infraestructura urbana, Gobierno digital y gestión de datos, Administración pública y eficiencia",
+          "source_file": "vw_Directorio_Startups_GovTech.csv",
+          "record_number": 113,
+          "kind": "declaracion_catalogo"
+        }
+      ],
+      "description": "FileDesk es una plataforma tecnológica de gestión documental y automatización de procesos impulsada por inteligencia artificial, diseñada para ayudar a organizaciones públicas y privadas a optimizar su operación, estructurar su información y tomar decisiones basadas en datos.\nFunciona como un hub central de procesos, donde se integran documentos, flujos de trabajo y datos en un solo entorno digital, eliminando la dispersión de la información y reduciendo la carga operativa manual.\nA través de capacidades como la clasificación inteligente de documentos, automatización de tareas, gestión de solicitudes (como PQRS), integración con sistemas existentes y analítica en tiempo real, FileDesk permite transformar procesos tradicionales en operaciones ágiles, trazables y eficientes.\nSu enfoque es altamente adaptable, lo que le permite aplicarse en distintos sectores como salud, educación, industria, servicios y gobierno, respondiendo tanto a necesidades internas (eficiencia operativa) como externas (mejor experiencia de usuarios o ciudadanos).\nMás allá de ser un software, FileDesk actúa como un habilitador de transformación digital, permitiendo a las organizaciones evolucionar desde modelos manuales hacia ecosistemas inteligentes, conectados y orientados a resultados.",
+      "pilot_declaration": "Sí. Desde FileDesk contamos con un esquema de Prueba de Concepto (PoC) / Piloto Gratuito diseñado específicamente para gobiernos locales.\n\nDuración estándar:\nEntre 8 y 12 semanas (2 a 3 meses), dependiendo del alcance definido con la entidad.\n\nAlcance básico del piloto:\n\nImplementación de la plataforma en un proceso crítico (ej. PQRS )\nDigitalización y gestión documental inicial\nAutomatización de flujos clave\nIntegración inicial con sistemas existentes (si aplica)\nDashboard con indicadores en tiempo real\nCapacitación a usuarios clave\nAcompañamiento técnico durante todo el piloto\n\nObjetivo del PoC:\nDemostrar resultados medibles en corto plazo, como reducción de tiempos de respuesta, mejora en trazabilidad y optimización operativa, facilitando la toma de decisión para una implementación a mayor escala.\n\nEste enfoque permite a las entidades validar el impacto sin riesgo, alineando la solución con sus necesidades reales antes de una adopción completa.",
+      "contract_declaration": "No informado",
+      "country_declaration": "Colombia - Ghana",
+      "pending": [
+        "Precio de licencia, puesta en marcha y costo mensual total: no confirmado.",
+        "Integración con los sistemas concretos del municipio: pendiente de demostración.",
+        "Seguridad, protección de datos, accesibilidad, soporte y condiciones de contratación: revisar antes del piloto."
+      ],
+      "source": {
+        "file": "vw_Directorio_Startups_GovTech.csv",
+        "record_number": 113
+      },
+      "web": {
+        "checked_at": "2026-12-15T01:39:54.049851+00:00",
+        "status": "con_extractos_publicos",
+        "sources": [
+          {
+            "url": "https://filedesk.com.co/",
+            "title": "Filedesk - Gestión Documental y de Procesos con IA",
+            "retrieved_at": "2026-12-15T01:39:53.098183+00:00",
+            "sha256": "07399d6e7f66c75ed1ec7f072e98331c3e208d50175bc6780cbd93c5e7a76366",
+            "quotes": [
+              "Hablar con el equipo de ventas  Intégrate con la herramienta que usas Ofrecemos una gran variedad de integraciones con otras aplicaciones.",
+              "Ofrecemos una gran variedad de integraciones con otras aplicaciones.",
+              "Ofrecemos una gran variedad de integraciones con otras aplicaciones.",
+              "Si la integración que necesitas no está en la lista, ¡La creamos para ti!"
+            ],
+            "status": "evidencia_textual",
+            "kind": "fuente_publica_del_proveedor",
+            "warning": "Texto público del proveedor; no es verificación independiente de desempeño ni certificación."
+          }
+        ],
+        "errors": [],
+        "search": {
+          "query": "Abka Colombia / Filedesk atención ciudadana reclamos",
+          "url": "https://html.duckduckgo.com/html/?q=Abka%20Colombia%20/%20Filedesk%20atenci%C3%B3n%20ciudadana%20reclamos",
+          "status": "sin_resultados_o_bloqueada",
+          "results": []
+        },
+        "cached": true
+      },
+      "priority": 2,
+      "fit_reason": "Coincide con atención ciudadana y con estos términos del reto: automatizacion flujos, integracion, solicitudes, automatizacion, clasificacion, canales. Ver los extractos y ajustes; el puntaje no es una probabilidad de éxito.",
+      "next_step": "Solicitar una demostración con 20 reclamos ficticios de dos canales. Verificar detección de duplicados, derivación y trazabilidad; pedir propuesta económica y condiciones de datos antes de acordar un piloto de 30 días."
+    },
+    {
+      "candidate_id": "GT-0348",
+      "company": "EMME ASSISTANCE",
+      "solution": "Nombre de solución no informado",
+      "web_raw": "https://vapadu.ai/",
+      "similarity": 0.064716,
+      "score": 0.169716,
+      "matched_terms": [
+        "datos consolidados",
+        "consolidados",
+        "canales",
+        "solicitudes",
+        "integracion",
+        "automatizacion",
+        "ciudadania",
+        "analisis"
+      ],
+      "adjustments": [
+        {
+          "points": 0.055,
+          "reason": "Declara una interfaz o modalidad que merece evaluar para un equipo pequeño; no prueba facilidad de adopción.",
+          "evidence_id": "GT-0348:simple"
+        },
+        {
+          "points": 0.025,
+          "reason": "Declara un piloto sin costo; confirmar alcance y costos posteriores.",
+          "evidence_id": "GT-0348:pilot_free"
+        },
+        {
+          "points": 0.025,
+          "reason": "El canal actual aparece en la declaración del catálogo.",
+          "evidence_id": "GT-0348:channel"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "GT-0348:simple",
+          "field": "tecnologias_utilizadas",
+          "quote": ".\n- Somos Partner de Meta, total uso de sus canales de comunicación, Whatsapp, Instagram y Facebook.\n- MCP \n- Cloud Computing, VPS, AWS.\n- ChaCha20-Poly1305 para el cifrado.\n- Docker\n- Git",
+          "source_file": "vw_Directorio_Startups_GovTech.csv",
+          "record_number": 348,
+          "kind": "declaracion_catalogo"
+        },
+        {
+          "evidence_id": "GT-0348:integration",
+          "field": "descripcion_solucion",
+          "quote": "un sistema híbrido entre CRM, mesa de entradas digital y asistentes automatizados (SDR), con integración vía APIs y arquitecturas tipo MCP.\nEn atención ciudadana, centraliza canales en un único flujo, automatiza respuestas y genera tickets con seguimiento. Internamente, opera como CRM de gestión ciudadana, registrando interacciones",
+          "source_file": "vw_Directorio_Startups_GovTech.csv",
+          "record_number": 348,
+          "kind": "declaracion_catalogo"
+        },
+        {
+          "evidence_id": "GT-0348:pilot_free",
+          "field": "poc_piloto_gratuito",
+          "quote": "No se contempla un esquema de piloto gratuito, dado que la implementación se encuentra sujeta a variables operativas y de terceros, tales como el volumen de mensajería, la provisión de líneas telefónicas, las integraciones requeridas y los recursos asignados por el",
+          "source_file": "vw_Directorio_Startups_GovTech.csv",
+          "record_number": 348,
+          "kind": "declaracion_catalogo"
+        },
+        {
+          "evidence_id": "GT-0348:codigo_abierto",
+          "field": "tecnologias_utilizadas",
+          "quote": "La tecnología que usamos es:\n- Motor de Diálogo desarrollado por VAPADU.\n- Modelos LLM Open Sources y privados.\n- Bases de datos Vectoriales.\n- Sistema de Micro Servicios.\n- Somos Partner de Meta, total uso de sus canales de comunicación, Whatsapp, Instagram y Facebook.\n- MCP \n- Cloud Computing, VPS, AWS.\n- ChaCha20-",
+          "source_file": "vw_Directorio_Startups_GovTech.csv",
+          "record_number": 348,
+          "kind": "declaracion_catalogo"
+        },
+        {
+          "evidence_id": "GT-0348:channel",
+          "field": "propuesta_gobierno_local",
+          "quote": "con la ciudadanía y la administración interna.\nCentraliza todos los canales en un único flujo operativo, con WhatsApp como canal principal, integrándose con Facebook, Instagram y web. Todas las interacciones se unifican en un solo sistema, eliminando fragmentación y asegurando una experiencia consistente.\nPermite recibir, interpretar y",
+          "source_file": "vw_Directorio_Startups_GovTech.csv",
+          "record_number": 348,
+          "kind": "declaracion_catalogo"
+        },
+        {
+          "evidence_id": "GT-0348:citizen_services",
+          "field": "sector_vertical",
+          "quote": "Atención ciudadana, Salud, Educación, Sostenibilidad (ambiente), Gestión de residuos, Infraestructura urbana, Gobierno digital y gestión de datos, Administración pública y eficiencia del Estado, Agua, Vivienda, Turismo, Energía, Cultura,",
+          "source_file": "vw_Directorio_Startups_GovTech.csv",
+          "record_number": 348,
+          "kind": "declaracion_catalogo"
+        }
+      ],
+      "description": "La solución se implementa transversalmente en las áreas del gobierno, resolviendo fragmentación de canales, falta de trazabilidad, sobrecarga operativa y ausencia de datos consolidados.\nFunciona como una capa inteligente de gestión que integra comunicación, automatización y datos, operando como un sistema híbrido entre CRM, mesa de entradas digital y asistentes automatizados (SDR), con integración vía APIs y arquitecturas tipo MCP.\nEn atención ciudadana, centraliza canales en un único flujo, automatiza respuestas y genera tickets con seguimiento. Internamente, opera como CRM de gestión ciudadana, registrando interacciones y permitiendo análisis en tiempo real.\nEn salud, automatiza la atención, gestiona turnos y organiza solicitudes. Internamente, estructura la información como sistema de gestión de pacientes/consultas, generando datos de comportamiento y demanda.\nEn educación, automatiza comunicación e inscripciones y centraliza la información. Internamente, gestiona leads como SDR automatizado, segmentando perfiles y optimizando conversión.\nEn sostenibilidad (residuos, agua, energía), registra incidencias, permite seguimiento y genera datos consolidados. Internamente, funciona como sistema de gestión operativa con indicadores para detección de patrones.\nEn infraestructura urbana y vivienda, permite monitorear y geolocalizar proyectos, vinculando interacciones y generando trazabilidad. Internamente, actúa como sistema de seguimiento de proyectos con registro de eventos.\nEn turismo y cultura, centraliza la comunicación, automatiza respuestas, incorpora geolocalización y permite que los usuarios, a través de un asistente turístico, creen recorridos personalizados. Internamente, gestiona interacciones como sistema de relacionamiento, generando datos de comportamiento.\nEn gobierno digital y administración pública, actúa como capa de integración (MCP), conectando sistemas, centralizando interacciones y convirtiendo conversaciones en datos estructurados para automatización, segmentación y toma de decisiones estratégicas.",
+      "pilot_declaration": "No se contempla un esquema de piloto gratuito, dado que la implementación se encuentra sujeta a variables operativas y de terceros, tales como el volumen de mensajería, la provisión de líneas telefónicas, las integraciones requeridas y los recursos asignados por el organismo.\nNo obstante, la solución se encuentra debidamente validada, tanto en el ámbito público como en el sector privado, y es posible demostrar su funcionamiento en entornos productivos mediante interacciones reales de ciudadanos.",
+      "contract_declaration": "No informado",
+      "country_declaration": "Argentina",
+      "pending": [
+        "Precio de licencia, puesta en marcha y costo mensual total: no confirmado.",
+        "Integración con los sistemas concretos del municipio: pendiente de demostración.",
+        "Seguridad, protección de datos, accesibilidad, soporte y condiciones de contratación: revisar antes del piloto."
+      ],
+      "source": {
+        "file": "vw_Directorio_Startups_GovTech.csv",
+        "record_number": 348
+      },
+      "web": {
+        "checked_at": "2026-12-15T01:39:56.932209+00:00",
+        "status": "con_extractos_publicos",
+        "sources": [
+          {
+            "url": "https://vapadu.ai/",
+            "title": "AI for Citizen Services & Government | Vapadu",
+            "retrieved_at": "2026-12-15T01:39:56.059951+00:00",
+            "sha256": "b61b68c2d3ed034513ad28ddc96e8838f36fc4cc141d7e220a76d8c8bd99e979",
+            "quotes": [
+              "AI for Citizen Services & Government | Vapadu Skip to content EN / ES / PT Let’s talk Artificial intelligence for citizen services The city, in conversation.",
+              "Vapadu is an AI platform for citizen services and government communication.",
+              "+ Vapadu is an AI platform for citizen services and government communication."
+            ],
+            "status": "evidencia_textual",
+            "kind": "fuente_publica_del_proveedor",
+            "warning": "Texto público del proveedor; no es verificación independiente de desempeño ni certificación."
+          }
+        ],
+        "errors": [],
+        "search": {
+          "query": "EMME ASSISTANCE atención ciudadana reclamos",
+          "url": "https://html.duckduckgo.com/html/?q=EMME%20ASSISTANCE%20atenci%C3%B3n%20ciudadana%20reclamos",
+          "status": "sin_resultados_o_bloqueada",
+          "results": []
+        },
+        "cached": true
+      },
+      "priority": 3,
+      "fit_reason": "Coincide con atención ciudadana y con estos términos del reto: datos consolidados, consolidados, canales, solicitudes, integracion, automatizacion. Ver los extractos y ajustes; el puntaje no es una probabilidad de éxito.",
+      "next_step": "Solicitar una demostración con 20 reclamos ficticios de dos canales. Verificar detección de duplicados, derivación y trazabilidad; pedir propuesta económica y condiciones de datos antes de acordar un piloto de 30 días."
+    }
+  ],
+  "status": "alternativas_para_validar",
+  "diagnostic": {
+    "reason": "",
+    "excluded": []
+  },
+  "model": {
+    "status": "no_ejecutado",
+    "selected_ids": []
+  },
+  "shortlist_count": 18,
+  "method": "TF-IDF (1–2 gramas) + ajustes explícitos + selección acotada por modelo abierto cuando está habilitado. Sin validación externa de efectividad.",
+  "pilot": {
+    "duration_days": 30,
+    "scope": "Un canal oficial, un tipo de reclamo y responsables definidos. No automatizar decisiones sensibles.",
+    "metrics": [
+      {
+        "name": "Tiempo de primera respuesta",
+        "formula": "Mediana de fecha de primera respuesta menos fecha de ingreso; informar horario de atención y casos sin respuesta por separado."
+      },
+      {
+        "name": "Resolución dentro del plazo",
+        "formula": "100 × reclamos cuyo plazo ya venció y que se resolvieron a tiempo / total de reclamos cuyo plazo ya venció; excluir duplicados y publicar el denominador."
+      }
+    ],
+    "baseline": "Medir los mismos indicadores durante dos semanas previas; la comparación antes/después no prueba causalidad."
+  },
+  "verification": {
+    "enabled": true,
+    "checked_options": 3,
+    "options_with_public_quotes": 2,
+    "pending_options": 1,
+    "note": "Una fuente accesible o una declaración del proveedor no certifica desempeño, costos ni compatibilidad."
+  }
+}

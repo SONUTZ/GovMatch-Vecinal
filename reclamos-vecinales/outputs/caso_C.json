@@ -1,0 +1,123 @@
+{
+  "generated_at": "2026-12-15T01:46:37.742550+00:00",
+  "query": "Tiempos elevados de respuesta a la ciudadanía, Falta de datos consolidados sobre requerimientos ciudadanos, Baja integración entre canales (presencial, telefónico, app, web)\nClasificación automática de solicitudes, Automatización de flujos internos, Integración inteligente de canales\nEl mismo reclamo ingresado por distintos canales",
+  "challenge_source": {
+    "file": "vw_Desafios_01.csv",
+    "record_number": 7
+  },
+  "profile": {
+    "channel": "desconocido",
+    "tools": "desconocido",
+    "technical_capacity": "limitada",
+    "budget": "limitado",
+    "country": "desconocido",
+    "hard_requirements": [
+      "offline_certificado"
+    ]
+  },
+  "options": [],
+  "status": "abstencion",
+  "diagnostic": {
+    "reason": "No se encontró una alternativa con evidencia suficiente para los requisitos indispensables. Esto no demuestra que la capacidad sea inexistente; falta confirmarla.",
+    "excluded": [
+      {
+        "candidate_id": "GT-0348",
+        "company": "EMME ASSISTANCE",
+        "unverified_requirements": [
+          "offline_certificado"
+        ]
+      },
+      {
+        "candidate_id": "GT-0347",
+        "company": "EMME ASSISTANCE",
+        "unverified_requirements": [
+          "offline_certificado"
+        ]
+      },
+      {
+        "candidate_id": "GT-0076",
+        "company": "H2LAT CHILE SPA",
+        "unverified_requirements": [
+          "offline_certificado"
+        ]
+      },
+      {
+        "candidate_id": "GT-0332",
+        "company": "Automatiza SpA",
+        "unverified_requirements": [
+          "offline_certificado"
+        ]
+      },
+      {
+        "candidate_id": "GT-0223",
+        "company": "EBR SOLUCIONES",
+        "unverified_requirements": [
+          "offline_certificado"
+        ]
+      },
+      {
+        "candidate_id": "GT-0219",
+        "company": "Qrcity",
+        "unverified_requirements": [
+          "offline_certificado"
+        ]
+      },
+      {
+        "candidate_id": "GT-0243",
+        "company": "Overtaker.online",
+        "unverified_requirements": [
+          "offline_certificado"
+        ]
+      },
+      {
+        "candidate_id": "GT-0245",
+        "company": "DATRIX INGENIERIA ASOCIADOS SPA",
+        "unverified_requirements": [
+          "offline_certificado"
+        ]
+      },
+      {
+        "candidate_id": "GT-0228",
+        "company": "REDJAR",
+        "unverified_requirements": [
+          "offline_certificado"
+        ]
+      },
+      {
+        "candidate_id": "GT-0065",
+        "company": "Effectus Software",
+        "unverified_requirements": [
+          "offline_certificado"
+        ]
+      },
+      {
+        "candidate_id": "GT-0113",
+        "company": "Abka Colombia / Filedesk",
+        "unverified_requirements": [
+          "offline_certificado"
+        ]
+      }
+    ]
+  },
+  "model": {
+    "status": "no_ejecutado",
+    "selected_ids": []
+  },
+  "shortlist_count": 0,
+  "method": "TF-IDF (1–2 gramas) + ajustes explícitos + selección acotada por modelo abierto cuando está habilitado. Sin validación externa de efectividad.",
+  "pilot": {
+    "duration_days": 30,
+    "scope": "Un canal oficial, un tipo de reclamo y responsables definidos. No automatizar decisiones sensibles.",
+    "metrics": [
+      {
+        "name": "Tiempo de primera respuesta",
+        "formula": "Mediana de fecha de primera respuesta menos fecha de ingreso; informar horario de atención y casos sin respuesta por separado."
+      },
+      {
+        "name": "Resolución dentro del plazo",
+        "formula": "100 × reclamos cuyo plazo ya venció y que se resolvieron a tiempo / total de reclamos cuyo plazo ya venció; excluir duplicados y publicar el denominador."
+      }
+    ],
+    "baseline": "Medir los mismos indicadores durante dos semanas previas; la comparación antes/después no prueba causalidad."
+  }
+}

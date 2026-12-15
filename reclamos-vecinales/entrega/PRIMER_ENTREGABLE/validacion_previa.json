@@ -1,0 +1,13 @@
+{
+  "status": "prepared_not_executed_on_kaggle",
+  "notebook": "reclamos_vecinales.ipynb",
+  "sha256": "2166c63ea17b00eb29352123f055eac6df987a89d3cb698f02bc71233ee2578d",
+  "code_cells": 12,
+  "syntax_checked": true,
+  "markdown_before_every_code_cell": true,
+  "shared_modules_identical": 7,
+  "A_B_C_and_judge_cell": true,
+  "gpu_preflight": true,
+  "kaggle_run_all": "pending",
+  "public_notebook_url": null
+}

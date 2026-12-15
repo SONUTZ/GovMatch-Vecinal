@@ -1,0 +1,190 @@
+{
+  "generated_at": "2026-12-15T20:02:07.699235+00:00",
+  "query": "Tiempos elevados de respuesta a la ciudadanía, Falta de datos consolidados sobre requerimientos ciudadanos, Baja integración entre canales (presencial, telefónico, app, web)\nClasificación automática de solicitudes, Automatización de flujos internos, Integración inteligente de canales\nEl mismo reclamo ingresado por distintos canales\nAnálisis predictivo para optimizar el mantenimiento y la vida útil de los activos., Integración inteligente de datos de diversas fuentes para una visión holística de la infraestructura., Plataformas de gestión de activos digitales con capacidad de análisis y visualización.\n--",
+  "challenge_source": null,
+  "profile": {
+    "channel": "whatsapp",
+    "tools": "desconocido",
+    "technical_capacity": "desconocida",
+    "budget": "desconocido",
+    "country": "desconocido",
+    "hard_requirements": [
+      "offline_certificado"
+    ]
+  },
+  "options": [],
+  "status": "abstencion",
+  "diagnostic": {
+    "reason": "No se encontró una alternativa con evidencia suficiente para los requisitos indispensables. Esto no demuestra que la capacidad sea inexistente; falta confirmarla.",
+    "excluded": [
+      {
+        "candidate_id": "GT-0348",
+        "company": "EMME ASSISTANCE",
+        "unverified_requirements": [
+          "offline_certificado"
+        ]
+      },
+      {
+        "candidate_id": "GT-0347",
+        "company": "EMME ASSISTANCE",
+        "unverified_requirements": [
+          "offline_certificado"
+        ]
+      },
+      {
+        "candidate_id": "GT-0185",
+        "company": "Cardinal",
+        "unverified_requirements": [
+          "offline_certificado"
+        ]
+      },
+      {
+        "candidate_id": "GT-0065",
+        "company": "Effectus Software",
+        "unverified_requirements": [
+          "offline_certificado"
+        ]
+      },
+      {
+        "candidate_id": "GT-0076",
+        "company": "H2LAT CHILE SPA",
+        "unverified_requirements": [
+          "offline_certificado"
+        ]
+      },
+      {
+        "candidate_id": "GT-0090",
+        "company": "OptiTask",
+        "unverified_requirements": [
+          "offline_certificado"
+        ]
+      },
+      {
+        "candidate_id": "GT-0223",
+        "company": "EBR SOLUCIONES",
+        "unverified_requirements": [
+          "offline_certificado"
+        ]
+      },
+      {
+        "candidate_id": "GT-0219",
+        "company": "Qrcity",
+        "unverified_requirements": [
+          "offline_certificado"
+        ]
+      },
+      {
+        "candidate_id": "GT-0228",
+        "company": "REDJAR",
+        "unverified_requirements": [
+          "offline_certificado"
+        ]
+      },
+      {
+        "candidate_id": "GT-0304",
+        "company": "YUMBA INTERACTIVE",
+        "unverified_requirements": [
+          "offline_certificado"
+        ]
+      },
+      {
+        "candidate_id": "GT-0332",
+        "company": "Automatiza SpA",
+        "unverified_requirements": [
+          "offline_certificado"
+        ]
+      },
+      {
+        "candidate_id": "GT-0269",
+        "company": "Solvo",
+        "unverified_requirements": [
+          "offline_certificado"
+        ]
+      },
+      {
+        "candidate_id": "GT-0199",
+        "company": "Pro city",
+        "unverified_requirements": [
+          "offline_certificado"
+        ]
+      },
+      {
+        "candidate_id": "GT-0243",
+        "company": "Overtaker.online",
+        "unverified_requirements": [
+          "offline_certificado"
+        ]
+      },
+      {
+        "candidate_id": "GT-0316",
+        "company": "Margay Studio",
+        "unverified_requirements": [
+          "offline_certificado"
+        ]
+      },
+      {
+        "candidate_id": "GT-0098",
+        "company": "VaFirma",
+        "unverified_requirements": [
+          "offline_certificado"
+        ]
+      },
+      {
+        "candidate_id": "GT-0293",
+        "company": "Munidigital",
+        "unverified_requirements": [
+          "offline_certificado"
+        ]
+      },
+      {
+        "candidate_id": "GT-0092",
+        "company": "LógicaSur (Terinol SA)",
+        "unverified_requirements": [
+          "offline_certificado"
+        ]
+      },
+      {
+        "candidate_id": "GT-0245",
+        "company": "DATRIX INGENIERIA ASOCIADOS SPA",
+        "unverified_requirements": [
+          "offline_certificado"
+        ]
+      },
+      {
+        "candidate_id": "GT-0113",
+        "company": "Abka Colombia / Filedesk",
+        "unverified_requirements": [
+          "offline_certificado"
+        ]
+      }
+    ]
+  },
+  "model": {
+    "status": "no_ejecutado",
+    "selected_ids": []
+  },
+  "shortlist_count": 0,
+  "method": "TF-IDF (1–2 gramas) + ajustes explícitos + selección acotada por modelo abierto cuando está habilitado. Sin validación externa de efectividad.",
+  "pilot": {
+    "duration_days": 30,
+    "scope": "Un canal oficial, un tipo de reclamo y responsables definidos. No automatizar decisiones sensibles.",
+    "metrics": [
+      {
+        "name": "Tiempo de primera respuesta",
+        "formula": "Mediana de fecha de primera respuesta menos fecha de ingreso; informar horario de atención y casos sin respuesta por separado."
+      },
+      {
+        "name": "Resolución dentro del plazo",
+        "formula": "100 × reclamos cuyo plazo ya venció y que se resolvieron a tiempo / total de reclamos cuyo plazo ya venció; excluir duplicados y publicar el denominador."
+      }
+    ],
+    "baseline": "Medir los mismos indicadores durante dos semanas previas; la comparación antes/después no prueba causalidad."
+  },
+  "verification": {
+    "enabled": true,
+    "checked_options": 0,
+    "options_with_public_quotes": 0,
+    "pending_options": 0,
+    "note": "Una fuente accesible o una declaración del proveedor no certifica desempeño, costos ni compatibilidad."
+  }
+}

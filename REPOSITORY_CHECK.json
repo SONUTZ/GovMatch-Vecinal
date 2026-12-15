@@ -1,0 +1,12 @@
+{
+  "source_validation": {
+    "python": 44,
+    "json": 25,
+    "notebooks": 6
+  },
+  "official_csv_hashes_verified": true,
+  "manual_databases_present": false,
+  "module_layout_preserved": true,
+  "kaggle_run_result": "not_confirmed",
+  "visibility_selected": "private"
+}

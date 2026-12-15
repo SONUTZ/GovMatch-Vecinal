@@ -1,0 +1,13 @@
+[
+ {"id":"A1","description":"El alumbrado está apagado y falta iluminación en la calle.","location":"Calle Las Palmas 40","created_at":"2026-12-13T08:00:00Z","expected_area":"Alumbrado público"},
+ {"id":"A2","description":"Luminaria apagada, no hay iluminación para caminar.","location":"Las Palmas 40","created_at":"2026-12-13T10:00:00Z","expected_area":"Alumbrado público"},
+ {"id":"A3","description":"Luminaria apagada, no hay iluminación para caminar.","location":"Calle Las Palmas 900","created_at":"2026-12-13T10:00:00Z","expected_area":"Alumbrado público"},
+ {"id":"L1","description":"Basura acumulada junto al contenedor sin recolección.","location":"Calle Parque Claro 70","created_at":"2026-12-13T10:00:00Z","expected_area":"Limpieza y residuos"},
+ {"id":"L2","description":"No pasan a recoger los residuos del contenedor, urge limpieza.","location":"Parque Claro 70","created_at":"2026-12-13T14:00:00Z","expected_area":"Limpieza y residuos"},
+ {"id":"W1","description":"La tubería pierde agua y está inundando la vía.","location":"Calle Lago Azul 12","created_at":"2026-12-12T07:00:00Z","expected_area":"Agua y saneamiento"},
+ {"id":"W2","description":"Hay fuga de agua en una tubería rota.","location":"Lago Azul 12","created_at":"2026-12-12T08:00:00Z","expected_area":"Agua y saneamiento"},
+ {"id":"N1","description":"Ruido y música durante todas las noches.","location":"Avenida Jardín Norte 10","created_at":"2026-12-12T20:00:00Z","expected_area":"Convivencia vecinal"},
+ {"id":"N2","description":"Bulla por altavoz que no deja dormir en la noche.","location":"Jardín Norte 10","created_at":"2026-12-13T01:00:00Z","expected_area":"Convivencia vecinal"},
+ {"id":"U1","description":"Necesito orientación para consultar una solicitud municipal.","location":"Referencia sin dirección precisa","created_at":null,"expected_area":"Revisión municipal"},
+ {"id":"U2","description":"Hay un bache grande en la vía y los autos golpean al pasar. Necesita reparación.","location":null,"created_at":null,"expected_area":"Obras públicas"}
+]

@@ -1,0 +1,60 @@
+{
+  "A": {
+    "seconds": 11.36,
+    "status": "alternativas_para_validar",
+    "model": "no_ejecutado",
+    "ids": [
+      "GT-0316",
+      "GT-0113",
+      "GT-0348"
+    ],
+    "web_statuses": [
+      "pendiente_de_validacion",
+      "con_extractos_publicos",
+      "con_extractos_publicos"
+    ],
+    "verification": {
+      "enabled": true,
+      "checked_options": 3,
+      "options_with_public_quotes": 2,
+      "pending_options": 1,
+      "note": "Una fuente accesible o una declaración del proveedor no certifica desempeño, costos ni compatibilidad."
+    }
+  },
+  "B": {
+    "seconds": 6.48,
+    "status": "alternativas_para_validar",
+    "model": "no_ejecutado",
+    "ids": [
+      "GT-0348",
+      "GT-0076",
+      "GT-0219"
+    ],
+    "web_statuses": [
+      "con_extractos_publicos",
+      "pendiente_de_validacion",
+      "con_extractos_publicos"
+    ],
+    "verification": {
+      "enabled": true,
+      "checked_options": 3,
+      "options_with_public_quotes": 2,
+      "pending_options": 1,
+      "note": "Una fuente accesible o una declaración del proveedor no certifica desempeño, costos ni compatibilidad."
+    }
+  },
+  "C": {
+    "seconds": 0.19,
+    "status": "abstencion",
+    "model": "no_ejecutado",
+    "ids": [],
+    "web_statuses": [],
+    "verification": {
+      "enabled": true,
+      "checked_options": 0,
+      "options_with_public_quotes": 0,
+      "pending_options": 0,
+      "note": "Una fuente accesible o una declaración del proveedor no certifica desempeño, costos ni compatibilidad."
+    }
+  }
+}

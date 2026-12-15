@@ -1,0 +1,11 @@
+{
+  "status": "incomplete",
+  "profile_A": "validado",
+  "profile_A_seconds": 83.51,
+  "profile_B": "timeout_600_seconds",
+  "pending": [
+    "C",
+    "judge_cell",
+    "Kaggle_Run_All"
+  ]
+}
